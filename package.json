@@ -1,0 +1,17 @@
+{
+  "name": "opd-token-allocation-engine",
+  "version": "1.0.0",
+  "description": "API-based service for hospital OPD token allocation with elastic capacity management",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "simulate": "node simulate.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
